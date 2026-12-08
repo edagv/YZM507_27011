@@ -1,0 +1,7 @@
+# Cell Tracking Challenge verisi GitHub'a yüklenmez (ödev kuralı 18.5)
+data/
+*.zip
+# Veri seti görüntüsü içeren şekiller yalnızca raporda yer alır
+figures_private/
+.ipynb_checkpoints/
+__pycache__/
