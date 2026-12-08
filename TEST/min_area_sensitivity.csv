@@ -1,0 +1,23 @@
+yontem,min_area,MAE
+Baseline,0,710.7
+Baseline,50,3.9
+Baseline,100,4.2
+Baseline,250,8.2
+Baseline,500,9.9
+Baseline,1000,10.6
+Baseline,1500,11.2
+Baseline,2000,13.9
+Baseline,3000,18.0
+Baseline,4000,20.2
+Baseline,6000,21.5
+Pipeline B,0,5.7
+Pipeline B,50,1.5
+Pipeline B,100,1.8
+Pipeline B,250,1.9
+Pipeline B,500,2.3
+Pipeline B,1000,3.7
+Pipeline B,1500,4.3
+Pipeline B,2000,4.8
+Pipeline B,3000,14.3
+Pipeline B,4000,18.7
+Pipeline B,6000,21.5
