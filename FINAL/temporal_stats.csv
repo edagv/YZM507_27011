@@ -1,0 +1,10 @@
+blok,seri,ort_mutlak_degisim,maks_mutlak_degisim,degisimler
+1,Gerçek,0.5,1,"[np.int64(-1), np.int64(0), np.int64(0), np.int64(-1)]"
+1,Baseline,3.0,4,"[np.int64(4), np.int64(-2), np.int64(3), np.int64(-3)]"
+1,Nihai,2.75,4,"[np.int64(-3), np.int64(4), np.int64(-1), np.int64(-3)]"
+2,Gerçek,0.75,1,"[np.int64(1), np.int64(1), np.int64(1), np.int64(0)]"
+2,Baseline,5.75,15,"[np.int64(0), np.int64(-15), np.int64(-5), np.int64(3)]"
+2,Nihai,1.5,2,"[np.int64(-1), np.int64(2), np.int64(-1), np.int64(2)]"
+3,Gerçek,0.0,0,"[np.int64(0), np.int64(0), np.int64(0), np.int64(0)]"
+3,Baseline,2.75,5,"[np.int64(2), np.int64(-5), np.int64(-2), np.int64(-2)]"
+3,Nihai,2.0,3,"[np.int64(2), np.int64(-3), np.int64(-1), np.int64(2)]"

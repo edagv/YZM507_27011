@@ -1,0 +1,16 @@
+group,sequence,frame,reference_count
+development,01,21,24
+development,01,23,24
+development,01,58,21
+development,01,59,21
+development,01,61,21
+development,01,64,21
+development,01,66,21
+development,01,69,21
+development,01,77,21
+development,01,80,20
+validation,01,1,23
+validation,01,4,23
+validation,01,13,23
+validation,01,34,24
+validation,01,51,23

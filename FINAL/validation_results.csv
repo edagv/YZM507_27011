@@ -1,0 +1,5 @@
+Pipeline,Validation MAE,Validation RMSE,Validation Bias,Validation Exact,Ortalama süre (s),Karmaşıklık,Dev MAE,Seçim
+Baseline (referans),7.4,8.9331,-7.4,0.2,0.0136,1,3.9,referans
+Pipeline A,10.0,10.8995,-10.0,0.0,0.0725,4,4.4,elendi
+Pipeline B,4.0,4.2426,-4.0,0.0,0.2655,6,1.5,NİHAİ
+Pipeline C,9.8,10.247,-9.8,0.0,0.4115,5,5.4,elendi

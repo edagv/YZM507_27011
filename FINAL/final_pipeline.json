@@ -1,0 +1,75 @@
+{
+  "name": "Pipeline B",
+  "experiment_id": "E24",
+  "seed": 29037,
+  "config": {
+    "intensity": "clahe",
+    "intensity_kw": {
+      "clip": 2.0,
+      "tile": 8
+    },
+    "filter": [
+      [
+        "gauss",
+        5
+      ]
+    ],
+    "seg": "adaptive",
+    "seg_kw": {
+      "block": 201,
+      "C": -5,
+      "gate": 0.5
+    },
+    "morph": [
+      [
+        "open",
+        5
+      ],
+      [
+        "close",
+        5
+      ],
+      [
+        "fill"
+      ]
+    ],
+    "split": null,
+    "split_kw": {},
+    "min_area": 50
+  },
+  "baseline_config": {
+    "intensity": "none",
+    "intensity_kw": {},
+    "filter": [],
+    "seg": "otsu",
+    "seg_kw": {},
+    "morph": [],
+    "split": null,
+    "split_kw": {},
+    "min_area": 50
+  },
+  "input_scaling": {
+    "mode": "uint8_native"
+  },
+  "match_reference": [
+    "01",
+    58
+  ],
+  "description": {
+    "intensity": "CLAHE (clip=2.0, tile=8)",
+    "filter": "Gauss 5x5",
+    "seg": "Adaptif (blok=201, C=-5, kapı=0.5)",
+    "morph": "Açma 5x5 → Kapama 5x5 → Delik doldurma"
+  },
+  "selection_rule": "min validation MAE; ties: RMSE, mean time, complexity",
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit_image": "0.25.2",
+    "opencv": "5.1.0",
+    "matplotlib": "3.10.0",
+    "pandas": "2.2.3",
+    "tifffile": "2026.11.26"
+  }
+}
