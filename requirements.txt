@@ -1,4 +1,4 @@
-# Not: main.ipynb çalıştırıldığında bu dosya, kullanılan ortamın TAM sürümleriyle otomatik yeniden yazılır.
+# Not: YZM507_1_27011.ipynb çalıştırıldığında bu dosya, kullanılan ortamın TAM sürümleriyle otomatik yeniden yazılır.
 numpy>=1.24
 scipy>=1.10
 scikit-image>=0.21
